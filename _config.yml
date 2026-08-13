@@ -1,0 +1,24 @@
+title: Oreoluwa Karunwi
+description: Machine Learning Engineer — Geospatial ML, Graph Neural Networks, and AI Systems
+baseurl: ""
+url: "https://oreoluwadavid.github.io"
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+# Site author
+author:
+  name: Karunwi Oreoluwa David
+  email: karunwioreoluwadavid@gmail.com
+  github: oreoluwadavid
+
+# Navigation
+header_pages:
+  - about.md
+  - projects.md
+
+# Exclude
+exclude:
+  - SPEC.md
+  - README_build.md

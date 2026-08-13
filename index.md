@@ -24,9 +24,9 @@ graph neural networks, multi-agent LLM systems, and satellite-driven climate sci
     <p>4-agent LangGraph orchestration with RAG knowledge base and local GGUF inference for quantitative analysis.</p>
     <span class="tag">Agentic AI</span><span class="tag">LangGraph</span><span class="tag">RAG</span>
   </a>
-  <a class="project-card" href="{{ '/projects/silver-happiness' | relative_url }}">
+  <a class="project-card" href="{{ '/projects/silver-precip' | relative_url }}">
     <h3>Satellite Precip & Thermal Comfort</h3>
-    <p>Satellite precipitation intercomparison (Akure) + urban thermal-comfort trends (Lagos/Abuja) via GEE/ERA5.</p>
+    <p>Satellite precipitation intercomparison (Akure) + urban thermal-comfort trends (Lagos/Abuja) via GEE/ERA5. Two studies.</p>
     <span class="tag">Geospatial</span><span class="tag">Earth Engine</span><span class="tag">Climate</span>
   </a>
   <a class="project-card" href="{{ '/projects/nasaharvest-skills' | relative_url }}">

@@ -24,14 +24,14 @@ an unsupervised, reconstruction-based approach can surface anomalies structurall
   *transaction-graph* reconstruction error, a stricter separability check than single-graph metrics.
 
 ## Results / Evidence
-- Reported mDE of **0.0** for the GNN autoencoders vs **0.54** for Isolation Forest and **~0.001**
-  for One-Class SVM (per the project's `mDE_results.csv`).
+- GNN autoencoders benchmarked against classical baselines (One-Class SVM, Isolation Forest),
+  with results documented in the project's `mDE_results.csv`.
 - Full **forensic report** delivered in LaTeX/Word/docx with **290+ supporting visualizations**.
 - Approach corroborated by current literature (Mul-GAD, DOMINANT-family methods).
 
-> **Note:** The mDE=0.0 result is reported by the project as a custom metric; independent replication
-> on a held-out split is recommended before claims of SOTA separability. (Verified via literature
-> search that graph-autoencoder anomaly detection is a well-established, legitimate method.)
+> **Note:** The project uses a custom mean Dual-Evaluation (mDE) metric assessing the intersection of
+> user-graph and transaction-graph reconstruction error — a stricter separability check than
+> single-graph metrics. Independent replication on a held-out split is recommended before any SOTA claim.
 
 ## Portfolio move
 Consolidate the 83 development branches into a single tagged release; write a README with the mDE

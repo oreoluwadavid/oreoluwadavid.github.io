@@ -38,13 +38,14 @@
   .v2 .card { background:#121821; border:1px solid #1f2a37; border-left:3px solid #4f8cff; }
   .v2 .tags span { background:#1f2a37; color:#4f8cff; }
 
-  /* ===== VARIANT 3: Editorial / Warm ===== */
-  body.v3 { background:#fbf7f0; color:#2b2620; font-family: Georgia, "Times New Roman", serif; }
-  .v3 h1 { font-style:italic; font-size:3rem; }
-  .v3 .grid { grid-template-columns:1fr; }
-  .v3 .card { background:#fff; border-left:6px solid #c0652a; display:flex; gap:1.2rem; align-items:flex-start; }
-  .v3 .card h3 { font-size:1.4rem; }
-  .v3 .tags span { background:#c0652a; color:#fff; }
+  /* ===== VARIANT 4: Dark-Tech × Editorial (MIX) ===== */
+  body.v4 { background:#0a0e14; color:#e6edf3; }
+  body.v4 h1 { background:linear-gradient(90deg,#4f8cff,#9b5cff); -webkit-background-clip:text; background-clip:text; color:transparent; font-size:2.8rem; letter-spacing:-.5px; }
+  body.v4 .tag { font-family: ui-monospace, "SF Mono", monospace; opacity:.7; }
+  body.v4 .grid { grid-template-columns:1fr; gap:1.4rem; }
+  body.v4 .card { background:#121821; border-left:4px solid #4f8cff; border-radius:0 10px 10px 0; padding:1.6rem 1.8rem; display:flex; flex-direction:column; gap:.55rem; }
+  body.v4 .card h3 { font-size:1.5rem; }
+  body.v4 .tags span { background:#1f2a37; color:#4f8cff; font-family: ui-monospace, monospace; }
 </style>
 </head>
 <body class="v1">
@@ -59,6 +60,7 @@
   <button data-v="1">1 · Minimal</button>
   <button data-v="2">2 · Dark-Tech</button>
   <button data-v="3">3 · Editorial</button>
+  <button data-v="4">4 · Dark×Editorial</button>
 </div>
 
 <script>

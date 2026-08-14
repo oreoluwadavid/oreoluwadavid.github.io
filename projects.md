@@ -84,10 +84,11 @@ permalink: /projects/
   <p>SQL/BigQuery exploratory segmentation analytics.</p>
   <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span></div>
 </a>
-<a class="row" href="{{ '/projects/torque-forecasting' | relative_url }}">
-  <h3>Multi-Model Torque Forecasting</h3>
-  <p>ARIMA / Prophet / LSTM / XGBoost comparison.</p>
-  <div class="tags"><span class="tag">Time Series</span><span class="tag">Forecasting</span></div>
-</a>
+
+<div class="section-title">Supporting Work</div>
+<ul>
+  <li><strong>Multi-Model Torque Forecasting</strong> — ARIMA / Prophet / LSTM / XGBoost comparison (supporting time-series evidence, not a standalone case study).</li>
+  <li><strong>Rice Crop & Frog Species Detection</strong>, <strong>Computer Vision Experiments (CNNs/GANs)</strong>, <strong>RL / Rubik's Solver</strong>, <strong>Hate Speech Detector</strong> — foundational/learning work; available on request.</li>
+</ul>
 
 <p style="margin-top:2.5rem"><a href="{{ '/' | relative_url }}">← Home</a></p>

@@ -85,9 +85,27 @@ a:hover{text-decoration:underline}
 .site-footer a{color:var(--muted)}
 .site-footer a:hover{color:var(--accent)}
 
-/* Responsive */
+/* Hero grid (home) */
+.hero-grid{display:grid;grid-template-columns:1fr 200px;gap:2rem;align-items:start;margin-bottom:1rem}
+.hero-text .tagline{font-family:var(--mono);color:var(--muted);font-size:1.05rem;margin:.3rem 0}
+.hero-text .role-line{color:var(--accent);font-size:.92rem;margin-bottom:1rem;font-family:var(--mono)}
+.hero-text .lede{color:var(--muted);max-width:60ch;margin-bottom:1.2rem}
+.hero-cta{font-family:var(--mono);font-size:.9rem}
+.hero-cta a{margin-right:.3rem}
+.hero-photo img{width:200px;height:200px;object-fit:cover;border-radius:12px;border:1px solid var(--border);background:var(--surface)}
+.hero-photo img[style*="none"]{display:none}
+
+/* result-line on project rows */
+.row .result-line{color:var(--accent);font-family:var(--mono);font-size:.82rem;margin-bottom:.5rem}
+
+/* Roles section (about) */
+.role-item{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.1rem 1.3rem;margin-bottom:1rem}
+.role-item h4{color:var(--text);font-size:1.05rem;margin-bottom:.2rem}
+.role-item .meta{font-family:var(--mono);color:var(--muted);font-size:.78rem;margin-bottom:.4rem}
+.role-item p{color:var(--muted);font-size:.9rem}
+
 @media (max-width:640px){
-  .hero h1{font-size:2.1rem}
-  .site-main{padding:2rem 1.1rem 3.5rem}
-  .footer-inner{flex-direction:column;gap:.6rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{order:-1}
+  .hero-photo img{width:120px;height:120px}
 }

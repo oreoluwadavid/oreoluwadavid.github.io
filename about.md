@@ -29,11 +29,29 @@ library of agent-compatible geospatial AI tooling and regularly compete in appli
   <div class="skill-box"><h4>Deployment</h4><ul><li>TF Serving, Flask</li><li>REST APIs, Docker</li><li>Firebase, Raspberry Pi</li><li>Linux VM admin</li></ul></div>
 </div>
 
-<div class="section-title">Involvement</div>
+<div class="section-title">Experience & Involvement</div>
+<div class="role-item">
+  <h4>Kaggle & Zindi Competitor</h4>
+  <p class="meta">Applied ML · Computer Vision · NLP · Geospatial</p>
+  <p>Active competitor across CV, NLP, and geospatial/agricultural challenges — including the GeoAI Aquaculture Pond Identification Challenge (13-document reference library + local eval harness replicating the official scoring formula).</p>
+</div>
+<div class="role-item">
+  <h4>Maintainer, nasaharvest-skills</h4>
+  <p class="meta">Open Source · Geospatial AI Tooling</p>
+  <p>Build and maintain a public library of 45+ agent-compatible geospatial & meteorological AI skills grounded in NASA Harvest, Earth Engine, ERA5, and TorchGeo.</p>
+</div>
+<div class="role-item">
+  <h4>Data Science Nigeria (DSN) — Certified Affiliate</h4>
+  <p class="meta">Professional Network</p>
+  <p>Certified affiliate member of DSN; affiliate member of the NVIDIA Developer Program.</p>
+</div>
+
+<div class="section-title">Writing & Research</div>
 <ul>
-  <li>Active competitor on Kaggle and Zindi (incl. GeoAI Aquaculture Pond Identification).</li>
-  <li>Certified affiliate member, Data Science Nigeria (DSN).</li>
-  <li>Affiliate member, NVIDIA Developer Program.</li>
+  <li>Bitcoin illicit-transaction detection — full forensic report (LaTeX/Word) with 290+ supporting visualizations.</li>
+  <li>Satellite precipitation intercomparison & urban thermal-comfort studies — thesis chapters (Akure / Lagos / Abuja).</li>
+  <li>GitHub repository impact analysis — ranked review of 10 repos / 156 branches (available on request).</li>
 </ul>
 
 <p style="margin-top:2rem"><a href="{{ '/' | relative_url }}">← Home</a> · <a href="mailto:karunwioreoluwadavid@gmail.com">Email</a> · <a href="https://github.com/oreoluwadavid">GitHub</a></p>
+

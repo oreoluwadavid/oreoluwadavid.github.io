@@ -34,5 +34,5 @@ title: UQA — Multi-Agent Market Analysis
   <h2>Portfolio move</h2>
   <p>Keep the UQA branch canonical; add a CI step for TA-Lib; write an architecture diagram of the 4-agent graph — a strong "agentic systems" showcase distinct from the pure-ML flagships.</p>
 
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

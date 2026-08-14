@@ -27,5 +27,5 @@ title: Urban Thermal Comfort (Lagos & Abuja)
   <h2>Portfolio move</h2>
   <p>This study pairs with the <a href="{{ '/projects/silver-precip' | relative_url }}">satellite-precipitation intercomparison</a> as the two halves of the <code>silver-happiness</code> repo. Both are finished, thesis-quality work; optionally merge into one repo with clearly labeled subdirectories.</p>
 
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

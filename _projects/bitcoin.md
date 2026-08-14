@@ -35,5 +35,5 @@ title: Bitcoin Illicit-Transaction Detection
   <h2>Portfolio move</h2>
   <p>Consolidate the 83 development branches into a single tagged release; write a README with the mDE definition, an architecture diagram, and headline results — this is the strongest flagship case study.</p>
 
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

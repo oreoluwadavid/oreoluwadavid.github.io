@@ -17,5 +17,5 @@ title: Rainfall Onset Prediction (Nigeria)
   </ul>
   <h2>Result</h2>
   <p>Rich, sound science — but the v9 delivery is broken at the integration seam (missing <code>benchmarks.py</code>, no <code>requirements.txt</code>, two non-integrating code layouts). Conditional revival only after those are fixed.</p>
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

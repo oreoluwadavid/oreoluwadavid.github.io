@@ -16,5 +16,5 @@ title: Financial Text Classifier
   </ul>
   <h2>Result</h2>
   <p>Operational-looking artifact with inference assets present. Add a training script and a metrics table (precision/recall/F1) to make it a strong deployment case study.</p>
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

@@ -34,5 +34,5 @@ title: nasaharvest-skills
 
   <p>🔗 <a href="https://github.com/oreoluwadavid/nasaharvest-skills">github.com/oreoluwadavid/nasaharvest-skills</a></p>
 
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

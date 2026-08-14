@@ -15,5 +15,5 @@ title: BigQuery Customer Segmentation
   </ul>
   <h2>Result</h2>
   <p>Partial analytics project. Document the BigQuery schema and reframe as a concise business case study — useful evidence of SQL/warehouse skills distinct from the ML-heavy projects.</p>
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

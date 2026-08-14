@@ -44,4 +44,4 @@ title: Home
   <div class="tags"><span class="tag">Open Source</span><span class="tag">45+ Skills</span><span class="tag">NASA Harvest</span></div>
 </a>
 
-<p style="margin-top:2.5rem"><a href="{{ '/projects' | relative_url }}">View all projects →</a></p>
+<p style="margin-top:2.5rem"><a href="{{ '/projects/' | relative_url }}">View all projects →</a></p>

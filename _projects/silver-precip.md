@@ -28,5 +28,5 @@ title: Satellite Precipitation Intercomparison (Akure)
   <h2>Portfolio move</h2>
   <p>Fix the sub-project's README (currently mismatched — describes an unrelated RL trading bot) and add a <code>requirements.txt</code>. This study pairs with the <a href="{{ '/projects/silver-thermal' | relative_url }}">urban thermal-comfort study</a> as the two halves of the <code>silver-happiness</code> repo.</p>
 
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

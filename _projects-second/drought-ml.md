@@ -16,5 +16,5 @@ title: Drought Prediction Pipeline
   </ul>
   <h2>Result</h2>
   <p>Near-complete, well-structured pipeline with unit tests and a security report. Blocked only by a W&B-artifact-bound data loader — a local CSV fallback would make it fully runnable.</p>
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

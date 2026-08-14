@@ -15,5 +15,5 @@ title: TensorFlow Serving Model API
   </ul>
   <h2>Result</h2>
   <p>Operational demo with artifacts and client present. Clean up paths/sample handling and add a README describing the REST endpoint contract — a good MLOps/deployment showcase.</p>
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

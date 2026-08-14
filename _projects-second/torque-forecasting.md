@@ -15,5 +15,5 @@ title: Multi-Model Torque Forecasting
   </ul>
   <h2>Result</h2>
   <p>Substantial research project. Consolidate into one clean pipeline with a metric comparison table — a strong traditional ML / time-series case study.</p>
-  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

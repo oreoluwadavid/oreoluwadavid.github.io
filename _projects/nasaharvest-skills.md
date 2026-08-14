@@ -1,35 +1,38 @@
 ---
-layout: page
+layout: default
 title: nasaharvest-skills
 ---
 
-# nasaharvest-skills — Public Geospatial/ML Skills Library
+<section class="page">
+  <h1 class="grad">nasaharvest-skills — Public Geospatial/ML Skills Library</h1>
+  <p class="subtitle">Open Source · 45+ Skills</p>
 
-*Open Source · 45+ Skills*
+  <h2>Problem</h2>
+  <p>Provide reusable, <strong>agent-compatible tooling</strong> for geospatial and meteorological ML workflows, grounded in real upstream documentation rather than ad hoc scripts — so AI agents can execute reproducible Earth-science pipelines.</p>
 
-## Problem
-Provide reusable, **agent-compatible tooling** for geospatial and meteorological ML workflows,
-grounded in real upstream documentation rather than ad hoc scripts — so AI agents can execute
-reproducible Earth-science pipelines.
+  <h2>Architecture / Approach</h2>
+  <ul>
+    <li><strong>45+ skills</strong> spanning:
+      <ul>
+        <li>NASA Harvest (CropHarvest, Presto, OpenMapFlow)</li>
+        <li>Google Earth Engine, Copernicus/ERA5</li>
+        <li>TorchGeo, geospatial foundation models (Prithvi, Clay)</li>
+        <li>MetPy, xarray</li>
+      </ul>
+    </li>
+    <li>Packaged for use with <strong>Claude Code</strong> and other agent-compatible tools (SKILL.md frontmatter, references, scripts).</li>
+  </ul>
 
-## Architecture / Approach
-- **45+ skills** spanning:
-  - NASA Harvest (CropHarvest, Presto, OpenMapFlow)
-  - Google Earth Engine, Copernicus/ERA5
-  - TorchGeo, geospatial foundation models (Prithvi, Clay)
-  - MetPy, xarray
-- Packaged for use with **Claude Code** and other agent-compatible tools (SKILL.md frontmatter,
-  references, scripts).
+  <h2>Results / Evidence</h2>
+  <ul>
+    <li>Public repository, <strong>already in active use and expansion</strong>.</li>
+    <li>The only project in the set that is simultaneously open-source, documented to a standard for external users, and actively maintained.</li>
+  </ul>
 
-## Results / Evidence
-- Public repository, **already in active use and expansion**.
-- The only project in the set that is simultaneously open-source, documented to a standard for
-  external users, and actively maintained.
+  <h2>Portfolio move</h2>
+  <p>Feature prominently — it demonstrates the documentation discipline the rest of the portfolio is being brought up to. Point reviewers here as the "standard."</p>
 
-## Portfolio move
-Feature prominently — it demonstrates the documentation discipline the rest of the portfolio is
-being brought up to. Point reviewers here as the "standard."
+  <p>🔗 <a href="https://github.com/oreoluwadavid/nasaharvest-skills">github.com/oreoluwadavid/nasaharvest-skills</a></p>
 
-🔗 [github.com/oreoluwadavid/nasaharvest-skills](https://github.com/oreoluwadavid)
-
-[← Back to projects]({{ '/projects' | relative_url }})
+  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+</section>

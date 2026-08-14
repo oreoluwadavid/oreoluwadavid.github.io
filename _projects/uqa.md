@@ -1,34 +1,38 @@
 ---
-layout: page
+layout: default
 title: UQA — Multi-Agent Market Analysis
 ---
 
-# UQA — Multi-Agent Quantitative Market Analysis Framework
+<section class="page">
+  <h1 class="grad">UQA — Multi-Agent Quantitative Market Analysis Framework</h1>
+  <p class="subtitle">LangGraph · RAG · Local LLM Inference</p>
 
-*LangGraph · RAG · Local LLM Inference*
+  <h2>Problem</h2>
+  <p>Automate multi-perspective quantitative market analysis (fundamentals, technicals, chart patterns, and strategy validation) using <strong>coordinated LLM agents</strong> rather than a single monolithic model — each perspective gets a specialist, and a validator checks the others.</p>
 
-## Problem
-Automate multi-perspective quantitative market analysis (fundamentals, technicals, chart patterns,
-and strategy validation) using **coordinated LLM agents** rather than a single monolithic model —
-each perspective gets a specialist, and a validator checks the others.
+  <h2>Architecture / Approach</h2>
+  <ul>
+    <li><strong>LangGraph <code>StateGraph</code> orchestrator</strong> (<code>AgentState</code> TypedDict) coordinating <strong>four domain agents</strong>:
+      <ul>
+        <li><code>FundamentalAnalystAgent</code></li>
+        <li><code>TechnicalAnalystAgent</code></li>
+        <li><code>VisualPatternRecognizerAgent</code></li>
+        <li><code>StrategyDebuggerValidatorAgent</code></li>
+      </ul>
+    </li>
+    <li><strong>Retrieval-augmented knowledge base</strong> (ChromaDB) for domain context.</li>
+    <li><strong>Backtrader-based backtesting</strong> tool.</li>
+    <li><strong>Local GGUF LLM provider</strong> via llama.cpp (<code>n_ctx=4096</code>) — no external API at inference.</li>
+  </ul>
 
-## Architecture / Approach
-- **LangGraph `StateGraph` orchestrator** (`AgentState` TypedDict) coordinating **four domain agents**:
-  1. `FundamentalAnalystAgent`
-  2. `TechnicalAnalystAgent`
-  3. `VisualPatternRecognizerAgent`
-  4. `StrategyDebuggerValidatorAgent`
-- **Retrieval-augmented knowledge base** (ChromaDB) for domain context.
-- **Backtrader-based backtesting** tool.
-- **Local GGUF LLM provider** via llama.cpp (`n_ctx=4096`) — no external API dependency at inference.
+  <h2>Results / Evidence</h2>
+  <ul>
+    <li>Working framework with a populated <code>requirements.txt</code> <strong>and test coverage</strong> — the only project in the set with both traits simultaneously.</li>
+    <li>A separate <code>PHI3</code> branch (food-shopping bot) is an unrelated proof-of-concept and is kept separate.</li>
+  </ul>
 
-## Results / Evidence
-- Working framework with a populated `requirements.txt` **and test coverage** — the only project in
-  the set with both traits simultaneously.
-- A separate `PHI3` branch (food-shopping bot) is an unrelated proof-of-concept and is kept separate.
+  <h2>Portfolio move</h2>
+  <p>Keep the UQA branch canonical; add a CI step for TA-Lib; write an architecture diagram of the 4-agent graph — a strong "agentic systems" showcase distinct from the pure-ML flagships.</p>
 
-## Portfolio move
-Keep the UQA branch canonical; add a CI step for TA-Lib; write an architecture diagram of the
-4-agent graph — a strong "agentic systems" showcase distinct from the pure-ML flagships.
-
-[← Back to projects]({{ '/projects' | relative_url }})
+  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+</section>

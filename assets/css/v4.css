@@ -1,0 +1,93 @@
+/* ===== v4 Design System: Dark-Tech × Editorial ===== */
+:root{
+  --bg:#0a0e14;
+  --surface:#121821;
+  --surface-2:#0f141d;
+  --border:#1f2a37;
+  --accent:#4f8cff;
+  --accent-2:#9b5cff;
+  --text:#e6edf3;
+  --muted:#8b98a9;
+  --mono:"SF Mono",ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--sans);
+  line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Header */
+.site-header{border-bottom:1px solid var(--border);background:rgba(10,14,20,.85);backdrop-filter:blur(8px);position:sticky;top:0;z-index:50}
+.header-inner{max-width:980px;margin:0 auto;padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--mono);font-weight:700;font-size:1.3rem;color:var(--text);letter-spacing:-.5px}
+.brand-dot{color:var(--accent)}
+.site-header nav{display:flex;gap:1.4rem;font-family:var(--mono);font-size:.9rem}
+.site-header nav a{color:var(--muted)}
+.site-header nav a:hover{color:var(--accent);text-decoration:none}
+
+/* Main */
+.site-main{max-width:980px;margin:0 auto;padding:3.5rem 1.5rem 5rem}
+
+/* Gradient heading (used on h1 / page titles) */
+.grad{
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+/* Landing */
+.hero h1{font-size:2.9rem;line-height:1.05;letter-spacing:-.5px;margin-bottom:.6rem}
+.hero .tagline{font-family:var(--mono);color:var(--muted);font-size:1.05rem;margin-bottom:.4rem}
+.hero .lede{color:var(--muted);max-width:60ch;margin-bottom:2.5rem}
+
+/* Editorial project row */
+.row{
+  display:block;background:var(--surface);border-left:4px solid var(--accent);
+  border-radius:0 10px 10px 0;padding:1.5rem 1.8rem;margin-bottom:1.3rem;
+  transition:transform .15s ease,border-color .15s ease;
+}
+.row:hover{transform:translateX(4px);border-left-color:var(--accent-2);text-decoration:none}
+.row h3{font-size:1.45rem;margin-bottom:.4rem;color:var(--text)}
+.row p{color:var(--muted);font-size:.95rem;margin-bottom:.7rem}
+.row .meta{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+
+/* Tags */
+.tags{margin-top:.5rem}
+.tag{display:inline-block;background:var(--surface-2);border:1px solid var(--border);
+  color:var(--accent);font-family:var(--mono);font-size:.72rem;padding:.18rem .55rem;border-radius:6px;margin:.25rem .3rem 0 0}
+
+/* Section heading */
+.section-title{font-family:var(--mono);font-size:.85rem;text-transform:uppercase;letter-spacing:2px;color:var(--accent);margin:3rem 0 1.2rem;border-bottom:1px solid var(--border);padding-bottom:.5rem}
+
+/* Project case-study page */
+.page h1{font-size:2.3rem;margin-bottom:.3rem}
+.page .subtitle{font-family:var(--mono);color:var(--muted);font-size:.95rem;margin-bottom:2rem}
+.page h2{font-family:var(--mono);font-size:1.1rem;color:var(--accent);margin:2.2rem 0 .8rem;text-transform:uppercase;letter-spacing:1px}
+.page p{margin-bottom:1rem;color:#cdd6e0}
+.page ul,.page ol{margin:0 0 1rem 1.4rem;color:#cdd6e0}
+.page li{margin-bottom:.4rem}
+.page blockquote{border-left:3px solid var(--accent-2);padding:.4rem 1rem;color:var(--muted);font-style:italic;margin:1rem 0;background:var(--surface-2);border-radius:0 8px 8px 0}
+.back-link{font-family:var(--mono);font-size:.85rem;color:var(--muted);margin-top:2.5rem;display:inline-block}
+
+/* About */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1rem}
+.skill-box{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem}
+.skill-box h4{font-family:var(--mono);color:var(--accent);font-size:.85rem;margin-bottom:.5rem}
+.skill-box ul{list-style:none;margin:0;font-size:.88rem;color:var(--muted)}
+.skill-box li{margin-bottom:.25rem}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--border);margin-top:3rem}
+.footer-inner{max-width:980px;margin:0 auto;padding:1.5rem;display:flex;justify-content:space-between;font-family:var(--mono);font-size:.82rem;color:var(--muted)}
+.site-footer a{color:var(--muted)}
+.site-footer a:hover{color:var(--accent)}
+
+/* Responsive */
+@media (max-width:640px){
+  .hero h1{font-size:2.1rem}
+  .site-main{padding:2rem 1.1rem 3.5rem}
+  .footer-inner{flex-direction:column;gap:.6rem}
+}

@@ -1,40 +1,39 @@
 ---
-layout: page
+layout: default
 title: Bitcoin Illicit-Transaction Detection
 ---
 
-# Unsupervised Illicit-Transaction Detection on the Bitcoin Network
+<section class="page">
+  <h1 class="grad">Unsupervised Illicit-Transaction Detection on the Bitcoin Network</h1>
+  <p class="subtitle">Graph Neural Networks · PyTorch · Google BigQuery</p>
 
-*Graph Neural Networks · PyTorch · Google BigQuery*
+  <h2>Problem</h2>
+  <p>Detect illicit transactions in the Bitcoin network <strong>without labeled training data</strong>, using only graph structure. Traditional supervised approaches fail on the long tail of unseen illicit behavior; an unsupervised, reconstruction-based approach surfaces anomalies structurally.</p>
 
-## Problem
-Detect illicit transactions in the Bitcoin network **without labeled training data**, using only
-graph structure. Traditional supervised approaches fail on the long tail of unseen illicit behavior;
-an unsupervised, reconstruction-based approach can surface anomalies structurally.
+  <h2>Architecture / Approach</h2>
+  <ul>
+    <li><strong>Graph-autoencoder family</strong> built in PyTorch over a <strong>1.4M-node</strong> Bitcoin transaction graph, sourced and processed via <strong>Google BigQuery</strong>:
+      <ul>
+        <li><code>GCN_GAE</code> (Graph Convolutional Autoencoder)</li>
+        <li><code>GAT_AE</code> (Graph Attention Autoencoder, 4 heads)</li>
+        <li><code>GraphSAGE_AE</code></li>
+        <li><code>DOMINANT</code> (attribute+structure reconstruction)</li>
+      </ul>
+    </li>
+    <li><strong>Classical baselines</strong> for comparison: One-Class SVM, Isolation Forest.</li>
+    <li><strong>Custom metric — mean Dual-Evaluation (mDE):</strong> assesses the intersection of <em>user-graph</em> and <em>transaction-graph</em> reconstruction error, a stricter separability check than single-graph metrics.</li>
+  </ul>
 
-## Architecture / Approach
-- **Graph-autoencoder family** built in PyTorch over a **1.4M-node** Bitcoin transaction graph,
-  sourced and processed via **Google BigQuery**:
-  - `GCN_GAE` (Graph Convolutional Autoencoder)
-  - `GAT_AE` (Graph Attention Autoencoder, 4 heads)
-  - `GraphSAGE_AE`
-  - `DOMINANT` (attribute+structure reconstruction)
-- **Classical baselines** for comparison: One-Class SVM, Isolation Forest.
-- **Custom metric — mean Dual-Evaluation (mDE):** assesses the intersection of *user-graph* and
-  *transaction-graph* reconstruction error, a stricter separability check than single-graph metrics.
+  <h2>Results / Evidence</h2>
+  <ul>
+    <li>GNN autoencoders benchmarked against classical baselines (One-Class SVM, Isolation Forest), with results documented in the project's <code>mDE_results.csv</code>.</li>
+    <li>Full <strong>forensic report</strong> delivered in LaTeX/Word/docx with <strong>290+ supporting visualizations</strong>.</li>
+    <li>Approach corroborated by current literature (Mul-GAD, DOMINANT-family methods).</li>
+  </ul>
+  <blockquote>The project uses a custom mean Dual-Evaluation (mDE) metric assessing the intersection of user-graph and transaction-graph reconstruction error — a stricter separability check than single-graph metrics. Independent replication on a held-out split is recommended before any SOTA claim.</blockquote>
 
-## Results / Evidence
-- GNN autoencoders benchmarked against classical baselines (One-Class SVM, Isolation Forest),
-  with results documented in the project's `mDE_results.csv`.
-- Full **forensic report** delivered in LaTeX/Word/docx with **290+ supporting visualizations**.
-- Approach corroborated by current literature (Mul-GAD, DOMINANT-family methods).
+  <h2>Portfolio move</h2>
+  <p>Consolidate the 83 development branches into a single tagged release; write a README with the mDE definition, an architecture diagram, and headline results — this is the strongest flagship case study.</p>
 
-> **Note:** The project uses a custom mean Dual-Evaluation (mDE) metric assessing the intersection of
-> user-graph and transaction-graph reconstruction error — a stricter separability check than
-> single-graph metrics. Independent replication on a held-out split is recommended before any SOTA claim.
-
-## Portfolio move
-Consolidate the 83 development branches into a single tagged release; write a README with the mDE
-definition, an architecture diagram, and headline results — this is the strongest flagship case study.
-
-[← Back to projects]({{ '/projects' | relative_url }})
+  <a class="back-link" href="{{ '/projects' | relative_url }}">← Back to projects</a>
+</section>

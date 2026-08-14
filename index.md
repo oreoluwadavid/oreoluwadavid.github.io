@@ -8,7 +8,7 @@ title: Home
     <div class="hero-text">
       <h1 class="grad">Karunwi Oreoluwa David</h1>
       <p class="tagline">Machine Learning Engineer · Geospatial ML · AI Systems</p>
-      <p class="role-line">BSc Meteorology (FUTA) · Kaggle & Zindi competitor · Maintainer, nasaharvest-skills</p>
+      <p class="role-line">Open to roles · Freelance ML on Fiverr &amp; Upwork · Maintainer, nasaharvest-skills</p>
       <p class="lede">I build end-to-end ML systems — from data acquisition through evaluation and
       reporting — across graph neural networks, multi-agent LLM systems, and satellite-driven climate
       science. Comfortable across resource-constrained infrastructure and full ML stacks (PyTorch, TensorFlow, XGBoost).</p>

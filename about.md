@@ -31,6 +31,11 @@ library of agent-compatible geospatial AI tooling and regularly compete in appli
 
 <div class="section-title">Experience & Involvement</div>
 <div class="role-item">
+  <h4>Open to Roles · Freelance ML Engineer</h4>
+  <p class="meta">Fiverr &amp; Upwork · Available for contract ML / geospatial / agentic work</p>
+  <p>Currently freelancing on Fiverr and Upwork, delivering applied ML — graph neural networks, multi-agent LLM systems, and satellite/geospatial pipelines — for client engagements.</p>
+</div>
+<div class="role-item">
   <h4>Kaggle & Zindi Competitor</h4>
   <p class="meta">Applied ML · Computer Vision · NLP · Geospatial</p>
   <p>Active competitor across CV, NLP, and geospatial/agricultural challenges — including the GeoAI Aquaculture Pond Identification Challenge (13-document reference library + local eval harness replicating the official scoring formula).</p>

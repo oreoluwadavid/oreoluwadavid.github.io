@@ -14,6 +14,6 @@ title: TensorFlow Serving Model API
     <li>REST client built on OpenCV + NumPy for image preprocessing and requests.</li>
   </ul>
   <h2>Result</h2>
-  <p>Operational demo with artifacts and client present. Clean up paths/sample handling and add a README describing the REST endpoint contract — a good MLOps/deployment showcase.</p>
+  <p>Operational TF Serving demo with artifacts and an OpenCV + NumPy REST client. A good MLOps / deployment showcase.</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

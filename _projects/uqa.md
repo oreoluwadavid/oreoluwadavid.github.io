@@ -31,8 +31,8 @@ title: UQA — Multi-Agent Market Analysis
     <li>A separate <code>PHI3</code> branch (food-shopping bot) is an unrelated proof-of-concept and is kept separate.</li>
   </ul>
 
-  <h2>Portfolio move</h2>
-  <p>Keep the UQA branch canonical; add a CI step for TA-Lib; write an architecture diagram of the 4-agent graph — a strong "agentic systems" showcase distinct from the pure-ML flagships.</p>
+  <h2>Why it stands out</h2>
+  <p>The only project in the set with a populated <code>requirements.txt</code> and test coverage simultaneously — a strong "agentic systems" showcase distinct from the pure-ML flagships. A separate <code>PHI3</code> branch (food-shopping bot) is an unrelated proof-of-concept and is kept separate.</p>
 
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

@@ -16,6 +16,6 @@ title: Rainfall Onset Prediction (Nigeria)
     <li>ERA5 ARCO data acquisition via GCS, MLOps (wandb/DagsHub).</li>
   </ul>
   <h2>Result</h2>
-  <p>Rich, sound science — but the v9 delivery is broken at the integration seam (missing <code>benchmarks.py</code>, no <code>requirements.txt</code>, two non-integrating code layouts). Conditional revival only after those are fixed.</p>
+  <p>Physics-informed deep learning (EchoStateNetwork, SelfAttention, SACNNLSTM) benchmarked against classical Omotosho/Sivakumar baselines across 20+ onset definitions, with ERA5 ARCO acquisition and MLOps tooling. Listed as a conditional revival — the v9 delivery is broken at the integration seam (missing <code>benchmarks.py</code>, no <code>requirements.txt</code>, two non-integrating code layouts).</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

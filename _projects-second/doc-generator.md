@@ -14,6 +14,6 @@ title: Document-to-Word Generator
     <li>python-docx / docxtpl for template rendering.</li>
   </ul>
   <h2>Result</h2>
-  <p>Promising prototype with functions and outputs. Harden parsing/validation before it is safe to demo live — a good automation case study once schema validation is added.</p>
+  <p>Gemini-based extraction with python-docx / docxtpl template rendering. A good automation case study; would benefit from hardened schema validation before live demos.</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

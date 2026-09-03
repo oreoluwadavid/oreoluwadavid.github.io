@@ -25,8 +25,8 @@ title: Satellite Precipitation Intercomparison (Akure)
     <li>Written up as thesis chapters (<code>CHAPTER_4.md</code> / <code>CHAPTER_5.md</code>).</li>
   </ul>
 
-  <h2>Portfolio move</h2>
-  <p>Fix the sub-project's README (currently mismatched — describes an unrelated RL trading bot) and add a <code>requirements.txt</code>. This study pairs with the <a href="{{ '/projects/silver-thermal' | relative_url }}">urban thermal-comfort study</a> as the two halves of the <code>silver-happiness</code> repo.</p>
+  <h2>Why it stands out</h2>
+  <p>Compares four satellite precipitation products against a reference over Akure (2001–2020) using KGE, bias, MAE, RMSE, and categorical skill scores, with additive, multiplicative, and quantile-mapping bias correction. Pairs with the <a href="{{ '/projects/silver-thermal' | relative_url }}">urban thermal-comfort study</a> as the two halves of the <code>silver-happiness</code> repo.</p>
 
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

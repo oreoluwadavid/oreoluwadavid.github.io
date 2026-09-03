@@ -23,6 +23,7 @@ author:
   scholar:
   x: karunwioreoluwadavid
   cv_pdf: /assets/docs/CV.pdf
+  skills_count: "45+"
 
 header_pages:
   - about.md

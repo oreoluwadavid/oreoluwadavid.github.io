@@ -15,6 +15,6 @@ title: Drought Prediction Pipeline
     <li>Spatial SPEI data for north/east/west/centre/south regions.</li>
   </ul>
   <h2>Result</h2>
-  <p>Near-complete, well-structured pipeline with unit tests and a security report. Blocked only by a W&B-artifact-bound data loader — a local CSV fallback would make it fully runnable.</p>
+  <p>Near-complete SPEI forecasting pipeline with XGBoost, LSTM, CNN, and a stacking ensemble, plus unit tests and a security report. Wavelet features and Optuna + W&B tracking included.</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

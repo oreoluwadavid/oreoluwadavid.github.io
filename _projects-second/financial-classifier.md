@@ -15,6 +15,6 @@ title: Financial Text Classifier
     <li>Categorized CSV output for downstream use.</li>
   </ul>
   <h2>Result</h2>
-  <p>Operational-looking artifact with inference assets present. Add a training script and a metrics table (precision/recall/F1) to make it a strong deployment case study.</p>
+  <p>TF-IDF + Random Forest classifier with pickle artifacts, deployment configuration, and categorized CSV output for downstream use.</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

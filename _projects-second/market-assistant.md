@@ -14,6 +14,6 @@ title: LLM Market Assistant
     <li>Polygon API integration for market data; structured outputs.</li>
   </ul>
   <h2>Result</h2>
-  <p>Advanced prototype notebook. Move to env-based secrets and add mocked tests — a top candidate for a second agentic-AI showcase alongside UQA.</p>
+  <p>Advanced LangChain + Polygon API prototype with tool-calling and structured outputs. A second agentic-AI candidate alongside UQA.</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

@@ -38,7 +38,7 @@ library of agent-compatible geospatial AI tooling and regularly compete in appli
 <div class="role-item">
   <h4>Kaggle & Zindi Competitor</h4>
   <p class="meta">Applied ML · Computer Vision · NLP · Geospatial</p>
-  <p>Active competitor across CV, NLP, and geospatial/agricultural challenges — including the GeoAI Aquaculture Pond Identification Challenge (13-document reference library + local eval harness replicating the official scoring formula).</p>
+  <p>Active competitor across CV, NLP, and geospatial/agricultural challenges — including the GeoAI Aquaculture Pond Identification Challenge (local eval harness replicating the official scoring formula).</p>
 </div>
 <div class="role-item">
   <h4>Maintainer, nasaharvest-skills</h4>

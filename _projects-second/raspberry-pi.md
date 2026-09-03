@@ -15,6 +15,6 @@ title: Raspberry Pi Occupancy Detector
     <li>Multiprocessing pipeline for live video.</li>
   </ul>
   <h2>Result</h2>
-  <p>Substantial applied prototype with tests and cloud/GPIO integration. Hardware not locally verifiable — document wiring, privacy handling, and safe config to make it a strong edge-AI case study.</p>
+  <p>Substantial edge-AI prototype with HOG and MobileNet-SSD detectors, GPIO control, real-time Firebase reporting, and a multiprocessing pipeline. Hardware not locally verifiable.</p>
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>

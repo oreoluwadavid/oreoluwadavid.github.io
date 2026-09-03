@@ -29,8 +29,8 @@ title: nasaharvest-skills
     <li>The only project in the set that is simultaneously open-source, documented to a standard for external users, and actively maintained.</li>
   </ul>
 
-  <h2>Portfolio move</h2>
-  <p>Feature prominently — it demonstrates the documentation discipline the rest of the portfolio is being brought up to. Point reviewers here as the "standard."</p>
+  <h2>Why it stands out</h2>
+  <p>The only project in the set that is simultaneously open source, documented to a standard for external users, and actively maintained. Feature prominently — it demonstrates the documentation discipline the rest of the portfolio is being brought up to.</p>
 
   <p>🔗 <a href="https://github.com/oreoluwadavid/nasaharvest-skills">github.com/oreoluwadavid/nasaharvest-skills</a></p>
 

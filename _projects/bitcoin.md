@@ -32,8 +32,8 @@ title: Bitcoin Illicit-Transaction Detection
   </ul>
   <blockquote>The project uses a custom mean Dual-Evaluation (mDE) metric assessing the intersection of user-graph and transaction-graph reconstruction error — a stricter separability check than single-graph metrics. Independent replication on a held-out split is recommended before any SOTA claim.</blockquote>
 
-  <h2>Portfolio move</h2>
-  <p>Consolidate the 83 development branches into a single tagged release; write a README with the mDE definition, an architecture diagram, and headline results — this is the strongest flagship case study.</p>
+  <h2>Why it stands out</h2>
+  <p>Strongest flagship in the portfolio: unsupervised detection on a 1.4M-node graph with classical baselines, custom mDE metric, and a 290+ figure forensic report. Independent replication on a held-out split is recommended before any SOTA claim.</p>
 
   <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to projects</a>
 </section>
